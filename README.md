@@ -15,20 +15,11 @@ Computer Science student at UNIP focused on back-end development with Java and C
 
 ### Projects
 
-<details>
-<summary><b>ENCORE</b> &nbsp;·&nbsp; Offline-first strength-training log &nbsp;·&nbsp; <code>TypeScript</code> <code>React</code> <code>PWA</code></summary>
-<br/>
-
-- **What it does:** logs workouts on the phone with no signal, account or server; data stays on the device
-- **Highlights:** load progression suggestions, personal records, progress charts, unit and end-to-end tests (Vitest, Playwright) and CI
-- **What I learned:** designing offline-first means planning local storage and data migrations from the start
-
-[Live demo →](https://encore-nine-zeta.vercel.app) · [Repository →](https://github.com/nICOLAS-user15/Encore)
 
 </details>
 
 <details>
-<summary><b>EAD CRECI Platform</b> &nbsp;·&nbsp; Front-end prototype of a course platform &nbsp;·&nbsp; <code>JavaScript</code> <code>Tailwind</code></summary>
+<summary><img src="https://raw.githubusercontent.com/nICOLAS-user15/ead-creci-plataforma/main/prototipo/icone.svg" width="20" height="20" align="top" alt="" />&nbsp; <b>EAD CRECI Platform</b> &nbsp;·&nbsp; Front-end prototype of a course platform &nbsp;·&nbsp; <code>JavaScript</code> <code>Tailwind</code></summary>
 <br/>
 
 - **What it does:** prototypes a replacement for a Moodle environment used to train real estate brokers, with student and admin profiles (fictional data, no back-end)
@@ -40,7 +31,7 @@ Computer Science student at UNIP focused on back-end development with Java and C
 </details>
 
 <details>
-<summary><b>Pac-Man Arcade</b> &nbsp;·&nbsp; Browser game for desktop and mobile &nbsp;·&nbsp; <code>JavaScript</code> <code>Canvas</code></summary>
+<summary><img src="https://raw.githubusercontent.com/nICOLAS-user15/arcade-game/main/assets/icons/icon.svg" width="20" height="20" align="top" alt="" />&nbsp; <b>Pac-Man Arcade</b> &nbsp;·&nbsp; Browser game for desktop and mobile &nbsp;·&nbsp; <code>JavaScript</code> <code>Canvas</code></summary>
 <br/>
 
 - **What it does:** a Pac-Man tribute with campaign and endless modes, playable with keyboard, touch or gamepad
@@ -51,11 +42,23 @@ Computer Science student at UNIP focused on back-end development with Java and C
 
 </details>
 
+<details>
+<summary><img src="https://raw.githubusercontent.com/nICOLAS-user15/Encore/main/public/logo.svg" width="20" height="20" align="top" alt="" />&nbsp; <b>Encore</b> &nbsp;·&nbsp; Offline-first strength-training log &nbsp;·&nbsp; <code>TypeScript</code> <code>React</code> <code>PWA</code></summary>
+<br/>
+
+- **What it does:** logs workouts on the phone with no signal, account or server; data stays on the device
+- **Highlights:** load progression suggestions, personal records, progress charts, unit and end-to-end tests (Vitest, Playwright) and CI
+- **What I learned:** designing offline-first means planning local storage and data migrations from the start
+
+[Live demo →](https://encore-nine-zeta.vercel.app) · [Repository →](https://github.com/nICOLAS-user15/Encore)
+
+</details>
+
 ### Stack
 
 <img src="https://skillicons.dev/icons?i=java,cs,dotnet,js,html,css,git,github,visualstudio,vscode&theme=dark&perline=10" alt="Java, C#, .NET, JavaScript, HTML, CSS, Git, GitHub, Visual Studio, VS Code" />
 
-**Currently learning:** SQL (MySQL), JavaScript, Cypress
+**Currently learning:** SQL (MySQL), advanced JavaScript, Cypress
 
 ---
 
